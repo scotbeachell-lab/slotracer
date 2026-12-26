@@ -1,0 +1,1 @@
+NPOINTS	equ	1178
